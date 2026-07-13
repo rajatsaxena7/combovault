@@ -1,0 +1,56 @@
+{
+  "$schema": "https://developers.reddit.com/schema/config-file.v1.json",
+  "name": "stackwatch",
+  "post": {
+    "dir": "dist/client",
+    "entrypoints": {
+      "default": {
+        "inline": true,
+        "entry": "splash.html"
+      },
+      "game": {
+        "entry": "game.html"
+      }
+    }
+  },
+  "server": {
+    "dir": "dist/server",
+    "entry": "index.cjs"
+  },
+  "menu": {
+    "items": [
+      {
+        "label": "Create a new post",
+        "description": "Stackwatch",
+        "location": "subreddit",
+        "forUserType": "moderator",
+        "endpoint": "/internal/menu/post-create"
+      }
+    ]
+  },
+  "triggers": {
+    "onAppInstall": "/internal/triggers/on-app-install"
+  },
+  "settings": {
+    "subreddit": {
+      "towerDifficulty": {
+        "type": "select",
+        "label": "Tower Difficulty",
+        "helpText": "How forgiving the physics are when a block lands off-center. Relaxed is easiest to keep standing; Strict is a real challenge.",
+        "defaultValue": "normal",
+        "options": [
+          { "label": "Relaxed - very forgiving", "value": "relaxed" },
+          { "label": "Normal - balanced", "value": "normal" },
+          { "label": "Strict - a real challenge", "value": "strict" }
+        ]
+      }
+    }
+  },
+  "scripts": {
+    "build": "vite build",
+    "dev": "vite build --watch"
+  },
+  "dev": {
+    "subreddit": "stackwatch_dev"
+  }
+}

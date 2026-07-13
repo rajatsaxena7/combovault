@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <link rel="stylesheet" type="text/css" href="splash.css" />
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, width=device-width, height=device-height, user-scalable=0"
+    />
+    <title>Stackwatch</title>
+  </head>
+  <body class="app">
+    <div class="backdrop"></div>
+    <div class="card">
+      <div class="hero-icon">🏗️</div>
+      <h1 class="title">Stackwatch</h1>
+      <p class="greeting" id="greeting"></p>
+      <p class="description">
+        The whole community is building one tower together — one block a day. Real physics
+        decides if it stands or falls, and everyone shares the fall.
+      </p>
+
+      <div class="features">
+        <div class="feature">
+          <span class="feature-icon">🎯</span>
+          <span>Tap to drop</span>
+        </div>
+        <div class="feature">
+          <span class="feature-icon">🤝</span>
+          <span>One shared tower</span>
+        </div>
+        <div class="feature">
+          <span class="feature-icon">🏆</span>
+          <span>Climb the leaderboard</span>
+        </div>
+      </div>
+
+      <button class="start-button" id="start-button">
+        <span>Start Building</span>
+      </button>
+    </div>
+
+    <footer class="footer">
+      <div class="docs-link" tabindex="0" id="docs-link">Docs</div>
+      <span class="divider">|</span>
+      <div class="docs-link" tabindex="0" id="playtest-link">r/Devvit</div>
+      <span class="divider">|</span>
+      <div class="docs-link" tabindex="0" id="discord-link">Discord</div>
+    </footer>
+    <script type="module" src="splash.ts" defer></script>
+  </body>
+</html>
